@@ -1,0 +1,119 @@
+import PageHero from '../components/PageHero'
+import Reveal from '../components/Reveal'
+import SectionHeading from '../components/SectionHeading'
+import CTAButton from '../components/CTAButton'
+import { images } from '../config/images'
+import { approaches } from '../data/approaches'
+import { siteConfig } from '../config/site'
+
+const principles = [
+  {
+    title: 'Safety first',
+    text: 'Every session moves at a pace that feels right for you. You are never pushed past what you are ready for, and you always hold the steering wheel.',
+  },
+  {
+    title: 'Whole-person care',
+    text: 'Mind, emotions, relationships and circumstances are considered together — healing happens in context, not in isolation.',
+  },
+  {
+    title: 'Evidence with humanity',
+    text: 'Recognised therapeutic approaches are combined with genuine warmth. Technique without care is not care — care without sound method is not enough.',
+  },
+  {
+    title: 'Tailored, never templated',
+    text: 'No single approach is right for everyone. Methods are chosen thoughtfully for you, and revisited as your needs change.',
+  },
+]
+
+export default function MyApproach() {
+  return (
+    <>
+      <PageHero
+        breadcrumb="My Approach"
+        eyebrow="My Approach"
+        title="A blend of evidence and empathy, shaped around you."
+        description="Shanthi draws on recognised therapeutic and coaching approaches and weaves them together with care — so that the method serves the person, never the other way around."
+        image={images.home.approach}
+        alt="Sunlight filtering through a green forest canopy"
+      />
+
+      {/* Approaches */}
+      <section className="bg-ivory py-24 sm:py-32">
+        <div className="container-luxe">
+          <SectionHeading
+            eyebrow="The Modalities"
+            title="Approaches used in session."
+            description="These are the frameworks Shanthi works within. Each is described here in plain language — and each is offered with the understanding that not every method is suitable for every person."
+          />
+
+          <div className="mt-16 grid gap-8 lg:grid-cols-2">
+            {approaches.map((a, i) => (
+              <Reveal
+                key={a.name}
+                delay={(i % 2) * 0.1}
+                className="group relative overflow-hidden rounded-3xl ring-1 ring-beige/60"
+              >
+                <div className="relative h-64 overflow-hidden bg-espresso">
+                  <img
+                    src={[images.services.hypnotherapyAlt, images.home.transformation, images.services.pastLifeAlt, images.home.selfDiscovery][i]}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-full w-full object-cover transition-transform duration-[1.4s] ease-smooth group-hover:scale-110"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-espresso/75 to-espresso/20" />
+                  <div className="absolute bottom-0 left-0 right-0 p-7">
+                    <span className="font-sans text-[0.65rem] uppercase tracking-wide-3 text-champagne">
+                      {a.shortName}
+                    </span>
+                    <h3 className="mt-2 font-display text-2xl text-ivory">{a.name}</h3>
+                  </div>
+                </div>
+                <div className="bg-ivory p-8">
+                  <p className="text-pretty font-sans text-base leading-relaxed text-espresso/75">
+                    {a.description}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Principles */}
+      <section className="bg-forest py-24 text-ivory sm:py-32">
+        <div className="container-luxe">
+          <SectionHeading
+            eyebrow="Principles"
+            title="How the work is held."
+            light
+          />
+          <div className="mt-16 grid gap-6 sm:grid-cols-2">
+            {principles.map((p, i) => (
+              <Reveal
+                key={p.title}
+                delay={(i % 2) * 0.1}
+                light
+                className="rounded-3xl border border-champagne/20 p-8"
+              >
+                <h3 className="font-display text-2xl text-champagne">{p.title}</h3>
+                <p className="mt-4 text-pretty font-sans text-base leading-relaxed text-ivory/75">
+                  {p.text}
+                </p>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal light className="mx-auto mt-16 max-w-2xl text-center">
+            <p className="text-pretty font-display text-2xl text-balance text-ivory">
+              The right approach is the one that meets you — honestly, respectfully, and at your pace.
+            </p>
+            <div className="mt-10">
+              <CTAButton href={siteConfig.booking.discoveryCallUrl} external variant="light" label="Book a Discovery Call" />
+            </div>
+          </Reveal>
+        </div>
+      </section>
+    </>
+  )
+}

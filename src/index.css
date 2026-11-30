@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --header-h: 5rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal font-sans antialiased;
+    font-feature-settings: 'liga', 'kern';
+  }
+
+  ::selection {
+    @apply bg-forest text-ivory;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-sand;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-beige rounded-full border-2 border-sand;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-champagne;
+  }
+}
+
+@layer components {
+  .container-luxe {
+    @apply mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12;
+  }
+
+  .container-prose {
+    @apply mx-auto w-full max-w-prose-narrow px-6 sm:px-8;
+  }
+
+  /* Editorial display heading */
+  .heading-xl {
+    @apply font-display font-medium leading-[1.05] tracking-tight text-forest;
+  }
+  .heading-lg {
+    @apply font-display font-medium leading-[1.1] tracking-tight text-forest;
+  }
+
+  .eyebrow {
+    @apply font-sans text-xs uppercase tracking-wide-3 text-gold;
+  }
+
+  /* Primary CTA */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-3 rounded-full bg-forest px-8 py-4
+      font-sans text-sm font-semibold uppercase tracking-wide-2 text-ivory
+      transition-all duration-500 ease-smooth
+      hover:bg-forest-deep hover:shadow-2xl hover:shadow-forest/30
+      focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold;
+  }
+
+  /* Ghost / outline CTA */
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-3 rounded-full border border-gold/50 px-8 py-4
+      font-sans text-sm font-semibold uppercase tracking-wide-2 text-forest
+      backdrop-blur-sm transition-all duration-500 ease-smooth
+      hover:border-forest hover:bg-forest hover:text-ivory
+      focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold;
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-3 rounded-full bg-ivory px-8 py-4
+      font-sans text-sm font-semibold uppercase tracking-wide-2 text-forest
+      transition-all duration-500 ease-smooth
+      hover:bg-white hover:shadow-xl hover:shadow-forest/20
+      focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold;
+  }
+
+  .link-underline {
+    @apply relative inline-block font-sans text-sm font-semibold uppercase tracking-wide-2 text-forest transition-colors duration-300;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute -bottom-1 left-0 h-px w-0 bg-gold transition-all duration-500 ease-smooth;
+  }
+  .link-underline:hover {
+    @apply text-gold;
+  }
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+
+  .card-surface {
+    @apply rounded-2xl bg-ivory shadow-[0_18px_50px_-24px_rgba(38,59,50,0.28)] ring-1 ring-beige/40;
+  }
+
+  .divider-leaf {
+    @apply mx-auto h-px w-24 bg-gradient-to-r from-transparent via-gold/60 to-transparent;
+  }
+
+  /* Full-bleed media with dark gradient overlay for text legibility */
+  .media-overlay {
+    @apply relative overflow-hidden bg-espresso;
+  }
+  .media-overlay::after {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-b from-espresso/55 via-espresso/25 to-espresso/70;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .letter-tight {
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
