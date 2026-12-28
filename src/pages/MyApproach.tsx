@@ -3,7 +3,33 @@ import Reveal from '../components/Reveal'
 import SectionHeading from '../components/SectionHeading'
 import CTAButton from '../components/CTAButton'
 import { images } from '../config/images'
-import { approaches } from '../data/approaches'
+
+const journeySteps = [
+  {
+    step: 'Step 01',
+    name: '01. Free 20-Minute Clarity Call',
+    description:
+      'We begin with a complimentary introductory conversation where you can briefly share what brings you here, ask questions and understand how I may be able to help.',
+  },
+  {
+    step: 'Step 02',
+    name: '02. Understanding Your Needs',
+    description:
+      'During our conversation, I get an initial understanding of your concerns, challenges and goals.',
+  },
+  {
+    step: 'Step 03',
+    name: '03. Personalised Therapy Approach',
+    description:
+      'Based on your needs, I explain the therapeutic approaches that may be suitable, such as hypnotherapy, regression therapy, inner child healing or subconscious rewiring.',
+  },
+  {
+    step: 'Step 04',
+    name: '04. Begin Your Transformation Journey',
+    description:
+      'If we mutually feel the approach is appropriate, we can discuss the session structure, duration and fees before scheduling your first session.',
+  },
+]
 
 const principles = [
   {
@@ -40,13 +66,13 @@ export default function MyApproach() {
       <section className="bg-ivory py-24 sm:py-32">
         <div className="container-luxe">
           <SectionHeading
-            eyebrow="The Modalities"
-            title="Approaches used in session."
-            description="These are the frameworks Shanthi works within. Each is described here in plain language — and each is offered with the understanding that not every method is suitable for every person."
+            eyebrow="How We Begin"
+            title="Every transformation begins with understanding."
+            description="Before beginning a therapy journey, it's important to understand what you're experiencing, what you wish to change and whether my approach is right for you."
           />
 
           <div className="mt-16 grid gap-8 lg:grid-cols-2">
-            {approaches.map((a, i) => (
+            {journeySteps.map((a, i) => (
               <Reveal
                 key={a.name}
                 delay={(i % 2) * 0.1}
@@ -63,7 +89,7 @@ export default function MyApproach() {
                   <div className="absolute inset-0 bg-gradient-to-t from-espresso/75 to-espresso/20" />
                   <div className="absolute bottom-0 left-0 right-0 p-7">
                     <span className="font-sans text-[0.65rem] uppercase tracking-wide-3 text-champagne">
-                      {a.shortName}
+                      {a.step}
                     </span>
                     <h3 className="mt-2 font-display text-2xl text-ivory">{a.name}</h3>
                   </div>
@@ -108,7 +134,7 @@ export default function MyApproach() {
               The right approach is the one that meets you — honestly, respectfully, and at your pace.
             </p>
             <div className="mt-10">
-              <CTAButton to="/book-call" variant="light" label="Book a Discovery Call" />
+              <CTAButton to="/book-call" variant="light" label="Book a 30 Min Clarity Call" />
             </div>
           </Reveal>
         </div>

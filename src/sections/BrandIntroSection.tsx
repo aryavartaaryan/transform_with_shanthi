@@ -8,7 +8,7 @@ export default function BrandIntroSection() {
     <section id="introduction" className="relative bg-ivory py-24 sm:py-32">
       <div className="container-luxe grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
         {/* Portrait side */}
-        <Reveal className="order-2 lg:order-1">
+        <Reveal>
           <div className="relative">
             <div className="absolute -inset-3 rounded-[2.5rem] bg-gradient-to-br from-beige to-champagne/30 blur-xl" />
             <div className="relative overflow-hidden rounded-[2.5rem]">
@@ -29,7 +29,7 @@ export default function BrandIntroSection() {
         </Reveal>
 
         {/* Text side */}
-        <Reveal delay={0.15} className="order-1 lg:order-2">
+        <Reveal delay={0.15}>
           <span className="eyebrow">Meet the Heart Behind the Work</span>
           <h2 className="heading-lg mt-5 text-4xl text-balance sm:text-5xl">
             A joyful being, a seeker of truth — here to walk with you through your darkest seasons and into your brightest growth.
