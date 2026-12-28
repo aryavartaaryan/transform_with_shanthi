@@ -122,7 +122,7 @@ export default function HeroSection() {
                 Shanthi Akula
               </p>
               <p className="mt-0.5 whitespace-nowrap text-center font-sans text-[0.48rem] font-medium uppercase tracking-[0.16em] text-[#9f503b] sm:text-[0.52rem] md:text-[0.48rem] lg:text-left lg:text-[0.56rem] lg:tracking-[0.2em]">
-                Healing · Empowerment · Growth
+                Therapist · Coach · Healer
               </p>
             </div>
           </motion.div>
