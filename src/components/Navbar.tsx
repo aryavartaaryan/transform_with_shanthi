@@ -49,10 +49,10 @@ export default function Navbar() {
         }`}
       >
         <div className="pointer-events-auto relative mx-auto max-w-[1060px]">
-          {/* Offset accent backing layer — signature curved bottom-right crescent */}
+          {/* Offset accent backing layer — signature curved bottom-right terracotta rim */}
           <div
             aria-hidden="true"
-            className={`pointer-events-none absolute inset-0 rounded-full bg-gold transition-transform duration-300 ease-smooth ${
+            className={`pointer-events-none absolute inset-0 rounded-full bg-[#B56852] transition-transform duration-300 ease-smooth ${
               scrolled
                 ? 'translate-x-[2px] translate-y-[4px]'
                 : 'translate-x-[3px] translate-y-[5px]'
