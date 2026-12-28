@@ -56,13 +56,17 @@ export default function HeroSection() {
               initial={reduceMotion ? false : { opacity: 0, y: 28 }}
               animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
               transition={{ duration: 1.1, ease, delay: 0.15 }}
-              className="mt-4 font-display text-[2.2rem] font-medium leading-[1.06] tracking-tight text-[#f1ede3] sm:mt-6 sm:text-[2.9rem] md:text-[2.65rem] lg:text-[3.65rem] xl:text-[4.25rem]"
+              className="mt-4 font-display leading-[1.03] sm:mt-6"
             >
-              Rewire Your Mind.
-              <br />
-              Break the Patterns.
-              <br />
-              <span className="text-[#dda96d]">Transform Your Life.</span>
+              <span className="block whitespace-nowrap text-[2.05rem] font-light tracking-[0.03em] text-[#f1ede3] sm:text-[2.75rem] md:text-[2.25rem] lg:text-[3.15rem] xl:text-[3.95rem]">
+                Rewire Your Mind.
+              </span>
+              <span className="block whitespace-nowrap text-[2.2rem] font-medium tracking-[0.01em] text-[#E29A82] sm:text-[2.95rem] md:text-[2.45rem] lg:text-[3.45rem] xl:text-[4.3rem]">
+                Break the Patterns.
+              </span>
+              <span className="block whitespace-nowrap text-[2.1rem] font-semibold tracking-[-0.02em] text-[#dda96d] sm:text-[2.85rem] md:text-[2.32rem] lg:text-[3.25rem] xl:text-[4.05rem]">
+                Transform Your Life.
+              </span>
             </motion.h1>
 
             <motion.p
