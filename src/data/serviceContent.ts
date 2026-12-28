@@ -1,7 +1,6 @@
 /**
- * Long-form service page content — preserved and reorganized from the existing
- * service pages on shanthiakula.graphy.com. Claims flagged in the audit are
- * framed with appropriate context and disclaimers.
+ * Long-form service & programme page content for all seven programmes.
+ * Claims flagged in the audit are framed with appropriate context and disclaimers.
  */
 
 export interface ContentBlock {
@@ -22,107 +21,51 @@ export interface ServicePage {
 }
 
 export const servicePages: Record<string, ServicePage> = {
-  'life-mastery-coaching': {
+  'hypnotherapy': {
     hero: {
-      eyebrow: 'Life Mastery Coaching',
-      title: 'A life by design — not by default.',
-      description: 'Dream big. Live even bigger. A transformative coaching journey toward your fullest potential, purpose and lasting fulfillment.',
-      image: '/images/nature/forest-path.jpg',
-      alt: 'A peaceful path winding through a lush green forest',
+      eyebrow: 'Hypnotherapy',
+      title: 'Deep calm, from which change can grow.',
+      description: 'Guiding individuals into a deeper state of trance to access the subconscious mind, identify root causes and work through limiting beliefs, emotional blocks and unresolved trauma.',
+      image: '/images/nature/forest-light.jpg',
+      alt: 'Sunlight filtering through a dense green forest',
     },
     body: [
       {
         type: 'paragraph',
-        text: `Welcome to the Journey of Life Mastery. As a Life Mastery Coach, Shanthi's mission is to guide you on a transformative path toward unlocking your fullest potential, achieving profound personal growth, and embracing a life filled with purpose and fulfillment. Here, we embark on a journey together, navigating the intricate threads of purpose, goal achievement, relationship management, and financial well-being to create a harmonious and thriving life.`,
+        text: 'Guiding individuals into a deeper state of trance to access the subconscious mind, identify root causes and work through limiting beliefs, emotional blocks and unresolved trauma. Using subconscious techniques, we work towards releasing unwanted patterns, addressing phobias and addictions, and supporting emotional well-being and positive behavioural changes.',
+      },
+      {
+        type: 'notice',
+        text: 'Hypnotherapy is a complementary, supportive practice and not a substitute for medical or psychiatric treatment. Hypnosis is not sleep — you remain aware and in control throughout a session. It is not suitable for everyone, and suitability is assessed individually.',
       },
       {
         type: 'heading',
-        text: 'Why Choose Life Mastery Coaching',
+        text: 'What a Session Is Like',
+      },
+      {
+        type: 'paragraph',
+        text: 'A hypnotherapy session begins with a conversation about what you would like to work on. Shanthi then guides you into a state of deep, comfortable relaxation — a natural, trance-like state you have likely experienced many times before, such as the moment of drifting between wakefulness and sleep. In this state, the mind is relaxed and receptive, and Shanthi works with the suggestions, imagery and resources agreed together. You remain in control at every point, and the session ends gently back to full wakefulness.',
+      },
+      {
+        type: 'heading',
+        text: 'How It Supports Change',
       },
       {
         type: 'list',
         items: [
-          'Tailored Approach: Each coaching journey is uniquely crafted to suit your individual needs and aspirations.',
-          'Accountability: A supportive framework that encourages accountability, ensuring consistent progress towards your goals.',
-          'Empowerment: You gain the tools and insights needed to take charge of your life and navigate challenges with confidence.',
-          'Sustainable Results: Together, we build habits and practices that lead to lasting positive change and continuous growth.',
+          'Deep Relaxation: a safe, natural state of calm that helps quiet the noise of everyday stress and opens access to the subconscious mind.',
+          'Root-Cause Exploration: identifying limiting beliefs, emotional blocks and unresolved experiences driving recurring challenges.',
+          'Releasing Unwanted Patterns: working supportively on phobias, habits, addictions and emotional triggers.',
+          'Integrated Care: used thoughtfully alongside coaching, regression therapy and evidence-informed approaches, tailored to what you need.',
         ],
       },
       {
-        type: 'quote',
-        text: 'Dream big. Live even bigger. Shanthi specialises in crafting flexible and independent lifestyles — every moment of the journey intentional, offering the freedom to savour what truly matters.',
-      },
-      {
         type: 'heading',
-        text: 'The Pillars of Life Mastery',
-      },
-      {
-        type: 'heading',
-        text: 'Discovering Purpose',
+        text: 'Suitability & Care',
       },
       {
         type: 'paragraph',
-        text: 'At the core of this work lies the exploration and understanding of your unique purpose. Together, we delve into the depths of your passions, values, and aspirations, unveiling the essence of what truly ignites your soul. Through introspective exercises and meaningful conversations, we illuminate the path to a purpose-driven life, where every action aligns with your authentic self.',
-      },
-      {
-        type: 'heading',
-        text: 'Achieving Goals',
-      },
-      {
-        type: 'paragraph',
-        text: 'Goals are the milestones that shape the trajectory of our lives. Whether you aspire to advance your career, enhance personal relationships, or embark on a new adventure, guidance, support, and strategic planning are provided. Together, we set SMART goals — Specific, Measurable, Achievable, Relevant, Time-Bound — and work collaboratively to turn your dreams into achievable, tangible realities.',
-      },
-      {
-        type: 'heading',
-        text: 'Vision Board Workshops',
-      },
-      {
-        type: 'paragraph',
-        text: 'Unleash the power of visualization with Vision Board Workshops. As your guide, Shanthi facilitates interactive sessions where you craft a visual representation of your goals, dreams, and aspirations. By aligning your intentions with tangible images, the stage is set for manifestation and transformation.',
-      },
-      {
-        type: 'heading',
-        text: 'Managing Relationships',
-      },
-      {
-        type: 'paragraph',
-        text: 'Thriving relationships form the foundation of a fulfilling life. You are supported in navigating the complexities of interpersonal dynamics, enhancing communication skills, and fostering meaningful connections. Whether improving existing relationships or forging new ones, strategies are explored to create positive, lasting bonds that contribute to your overall well-being.',
-      },
-      {
-        type: 'heading',
-        text: 'Dealing with In-Laws & Challenging Relationships',
-      },
-      {
-        type: 'paragraph',
-        text: 'Navigating complex relationships — especially with in-laws or other challenging dynamics — demands a delicate balance of empathy, communication, and boundary-setting. Together, we explore effective communication strategies, establish healthy boundaries, and foster mutual understanding. Whether managing expectations, resolving conflict, or building stronger connections, this journey empowers you with the tools needed to navigate challenging relationships with newfound confidence and harmony — transforming challenges into opportunities for growth and connection.',
-      },
-      {
-        type: 'heading',
-        text: 'Stress Reduction',
-      },
-      {
-        type: 'paragraph',
-        text: 'In the fast-paced tapestry of life, managing stress is key to maintaining well-being. Within a personalised stress-reduction programme, you are guided in creating a toolkit for stress resilience. Through mindfulness practices, time management techniques, and tailored strategies, stress is alleviated and a balanced, peaceful life is promoted.',
-      },
-      {
-        type: 'heading',
-        text: 'Improving Financial Well-being',
-      },
-      {
-        type: 'paragraph',
-        text: 'Financial health is a crucial aspect of a balanced life. Together, we assess your current financial landscape, identify areas for improvement, and develop effective strategies for financial growth. By cultivating a healthy relationship with money and implementing sound financial practices, greater stability, security, and freedom to pursue your life goals can be achieved.',
-      },
-      {
-        type: 'heading',
-        text: 'Overall Progress & Fulfillment',
-      },
-      {
-        type: 'paragraph',
-        text: 'Life Mastery is about holistic progress. Through coaching sessions, you experience a comprehensive approach that considers all aspects of your life — aligning actions with values, fostering a growth mindset, and cultivating resilience to overcome challenges. Together, the way is paved for continuous improvement, empowerment, and the attainment of a life filled with joy and purpose.',
-      },
-      {
-        type: 'notice',
-        text: 'Coaching supports personal growth and goal achievement. It is not a substitute for medical or psychiatric care, and no specific outcome is guaranteed.',
+        text: "Hypnotherapy is offered as part of a broader therapeutic plan and is not used in isolation for serious mental-health conditions. Suitability is assessed individually during your discovery call and sessions, and any concerns about medical or psychiatric symptoms are always directed to qualified medical care. Hypnotherapy can be combined with other approaches in Shanthi's toolkit — such as REBT, ACT, trauma-informed care and regression therapy — depending on your needs.",
       },
     ],
   },
@@ -131,14 +74,14 @@ export const servicePages: Record<string, ServicePage> = {
     hero: {
       eyebrow: 'Past Life Regression Therapy',
       title: 'Journey across time — explore the depths of self-understanding.',
-      description: 'A contemplative, exploratory therapy that offers a unique gateway into the hidden narratives and patterns that shape the present.',
+      description: 'Going back in time to explore the roots of recurring patterns, unexplained emotions and deep-rooted experiences, addressing underlying causes and gaining insights for future life progression.',
       image: '/images/nature/waterfall-stream.jpg',
       alt: 'A waterfall surrounded by lush green mountains',
     },
     body: [
       {
         type: 'paragraph',
-        text: `Embarking on the journey of self-discovery is a profound and transformative endeavor, and Past Life Regression Therapy serves as a unique gateway to explore the depths of our being. This therapeutic approach is designed for those seeking to understand and reflect upon present-day challenges that may be connected to experiences and patterns beyond ordinary memory. By gently exploring the recesses of the subconscious mind, it unveils the hidden narratives, unresolved emotions and persistent patterns that may influence current emotional, physical, or relationship experiences.`,
+        text: 'Going back in time to explore the roots of recurring patterns, unexplained emotions and deep-rooted experiences, addressing underlying causes and gaining insights for future life progression. A guided journey into your subconscious to explore past-life memories, emotional connections and experiences that may offer a new perspective on your present life.',
       },
       {
         type: 'notice',
@@ -150,7 +93,7 @@ export const servicePages: Record<string, ServicePage> = {
       },
       {
         type: 'paragraph',
-        text: 'Past Life Regression allows us to see beyond the confusion and illusions of this life and bring about a healing of the past that resonates into our present. Present-day experiences can sometimes carry the echo of older wounds: panic attacks, emotional outbursts, blocked feelings, numbness, unexplained physical pain, phobias, obsessions, nightmares or recurring relationship problems. These may be brought to conscious awareness by anxiety, anger, depression and recurring patterns — and regression offers a space to explore them with support and context.',
+        text: 'Past Life Regression allows us to see beyond the confusion and illusions of this life and bring about a healing of the past that resonates into our present. Present-day experiences can sometimes carry the echo of older wounds: panic attacks, emotional outbursts, blocked feelings, numbness, unexplained physical pain, phobias, obsessions, nightmares or recurring relationship problems. Regression offers a calm, supported space to explore them with context and reflection.',
       },
       {
         type: 'heading',
@@ -188,31 +131,27 @@ export const servicePages: Record<string, ServicePage> = {
   'narcissistic-abuse-recovery': {
     hero: {
       eyebrow: 'Breakthrough from Narcissistic Abuse',
-      title: 'You can\'t change what you can\'t see.',
-      description: 'A compassionate, step-by-step program to recognise, recover from and move beyond narcissistic relationships — healing with strength, clarity and self-love.',
+      title: 'Rebuild your confidence and attract conscious love.',
+      description: 'A 6-Step Proven-to-Work Framework that will help you recover, move on, heal and date smart after narcissistic relationships.',
       image: '/images/nature/ocean-horizon.jpg',
       alt: 'A calm, cinematic ocean horizon at golden hour',
     },
     body: [
       {
         type: 'paragraph',
-        text: `Up until the age of seven, children are described as being in theta brainwave states — a state in which what you observed consistently over time in your childhood becomes your default way of viewing yourself and the world. Your blueprints for relationships, careers, self-worth, financial wealth, and even physical health were created in childhood, and that is not your fault. Unless you awaken and learn to reprogram your subconscious mind, your life can continue to unfold as a mirror of your painful past. The good news is that, with the Breakthrough Program, extensive therapy and transformative techniques, you can profoundly transform your subconscious mind and liberate yourself from toxic generational patterns of the past.`,
+        text: 'A 6-Step Proven-to-Work Framework that will help you recover, move on, heal and date smart after narcissistic relationships so you can rebuild your confidence and attract conscious love. Understand manipulation, break emotional dependency, establish healthy boundaries and rediscover the person you were before the relationship.',
       },
       {
         type: 'notice',
-        text: 'The theta-state description is presented as a perspective within this modality, not as scientifically established fact. Recovery is a personal journey, outcomes vary, and no specific technique guarantees healing. If you are in an abusive situation, please prioritise your safety.',
-      },
-      {
-        type: 'paragraph',
-        text: 'We are smart men and women who make poor choices again and again, unaware that our subconscious mind is stuck in survival strategies we relied on as children. Personal growth and development is as much a conscious journey as it is a spiritual one. Shanthi can access the wounded parts of you and guide you towards allowing light and love to enter where you need to be healed the most. The transformational tools offered help you level up in every area of your life. When you develop confidence in your talents, your mind, and your decision-making process, you become a magnet for authentic love and fulfilling careers — and a healthy role model for your children.',
+        text: 'Recovery is a personal journey, outcomes vary, and no specific technique guarantees healing. If you are in an abusive situation, please prioritise your safety and contact local emergency or support services.',
       },
       {
         type: 'heading',
-        text: 'It\'s Not You — It\'s Your Programming',
+        text: "It's Not You — It's Your Programming",
       },
       {
         type: 'paragraph',
-        text: 'Childhood emotional neglect leaves us with trust issues. As adults, we never ask for help and believe we must tackle life\'s hardships completely on our own. Feeling ignored has caused us to repress our needs, minimise our pain, and accept whatever crumbs fall into our lap. We have trouble finding our purpose in life, and our thinking can feel disorganised. No one taught us how to process or regulate our emotions, and as a result we may be prone to food, chemical, and relationship addiction. In the throes of addiction, we can run from our invisible scars. We are haunted by shame, and blame ourselves for things we are not responsible for. Our sense of worth is tied to the approval of others, which leaves us sensitive to the slightest criticism. We never feel good enough, and self-neglect becomes a pattern. Our scars are invisible, even to us — which can leave us locked within subconscious loops of self-sabotaging habitual thinking and behaviours, such as codependency.',
+        text: 'Up until the age of seven, children absorb what they observe consistently over time as their default blueprint for relationships, self-worth and safety. Unless you awaken and learn to reprogram those subconscious patterns, life can continue to mirror past wounds. With the Breakthrough Program, extensive therapy and transformative techniques, you can work toward liberating yourself from painful cycles and becoming a magnet for authentic love and healthier relationships.',
       },
       {
         type: 'heading',
@@ -220,11 +159,7 @@ export const servicePages: Record<string, ServicePage> = {
       },
       {
         type: 'paragraph',
-        text: 'Narcissism is a personality trait characterised by excessive self-importance and a constant need for admiration. Narcissists often lack empathy, and their actions can have profound effects on the people around them. People who fall prey to narcissistic behaviour often find themselves entangled in a web of manipulation, emotional abuse, and a distorted sense of self-worth. One of the most evident impacts is a lack of self-esteem: narcissists thrive on diminishing others to elevate themselves, leaving their victims questioning their value and competence.',
-      },
-      {
-        type: 'paragraph',
-        text: 'Relationships bear the brunt of narcissistic influence, with victims often experiencing difficulties forming and maintaining healthy connections. Emotional well-being is also significantly impacted — anxiety, depression, and heightened stress levels are common responses to the constant emotional turmoil inflicted. The gaslighting and manipulation techniques used by narcissists can leave victims questioning their reality, leading to confusion and emotional distress. Leaving a narcissistic relationship often involves a process of healing and rebuilding: therapy to address the emotional scars, restoring a sense of self-worth, and reclaiming control over one\'s life. Breaking free requires a combination of self-awareness, support from others, and a commitment to healing.',
+        text: 'Narcissism is a personality trait characterised by excessive self-importance and a constant need for admiration. Narcissists often lack empathy, and their actions can leave people entangled in manipulation, gaslighting and emotional turmoil — eroding self-esteem and leaving survivors questioning their reality and worth. Breaking free involves understanding the patterns, breaking emotional dependency, setting firm boundaries and rebuilding trust in yourself.',
       },
       {
         type: 'heading',
@@ -236,15 +171,15 @@ export const servicePages: Record<string, ServicePage> = {
       },
       {
         type: 'paragraph',
-        text: 'Narcissists do that because they are mentally ill — it is part of the illness. They don\'t truly refuse your love; it reminds them of the trauma from their childhood, and they believe that if they believed you and loved you back, they would be hurt just as badly as when they were kids. Instead, they do everything they can to first push you away, and second to destroy you. Victims often fall for narcissists because of their deceptive words — "I love you", "I\'m sorry", "I\'ll never do it again" — none of which are meant. In more severe cases, therapists may advise those still living with a narcissist to distance themselves and establish no contact. The first step toward breaking free from this cycle is awareness: reading extensively on the subject can provide valuable insights. It won\'t take the hurt away, but it helps to know that it wasn\'t you, and that you are not alone. Awareness alone cannot heal you — seeking further knowledge and taking actionable steps are essential for survivors to move forward, heal, and become the best version of themselves.',
+        text: 'Genuine intimacy can trigger deep unresolved defensiveness and trauma, leading them to push away and undermine the very people who care most. Survivors are often drawn in by deceptive promises that feel deeply real at the beginning. Awareness is the first step toward breaking free: understanding that it was not you, and that you are not alone — followed by actionable healing steps to move forward.',
       },
       {
         type: 'heading',
-        text: 'Why don\'t victims of narcissistic abuse leave as the abuse increases?',
+        text: "Why don't victims of narcissistic abuse leave as the abuse increases?",
       },
       {
         type: 'paragraph',
-        text: 'If abuse were obvious from the start, leaving would be straightforward. Instead, abuse typically escalates gradually: the relationship begins with compliments, gifts and attention that make leaving feel unthinkable. Over years, the pattern shifts — confusion, neglect, anger, insults — while the victim stays, because the person they knew still seems present, and each escalation is explained away as a phase. By the time the truth becomes clear, lives are enmeshed: there are children, homes, and shared histories to untangle. Leaving an abusive relationship is like cutting your leg off to save your life — it is not as simple as walking out the door. First, the abuse must be identified. That task is daunting and exhausting on every level, and no one walks into an abusive relationship willingly.',
+        text: 'If abuse were obvious from the start, leaving would be straightforward. Instead, it typically escalates gradually after an initial phase of affection, gifts and intense attention. Over time lives become enmeshed with shared homes, histories and families, making departure deeply daunting. Identifying the pattern with compassion and support is the vital turning point.',
       },
       {
         type: 'heading',
@@ -252,7 +187,7 @@ export const servicePages: Record<string, ServicePage> = {
       },
       {
         type: 'paragraph',
-        text: 'Narcissists are very secretive because deep inside they are defensive and lack integrity. They tend to be combative and not honest, not only with others but also with themselves. They are often described as "glib" — shallow, insincere, and overly simple in their thoughts and communication — which makes truthfulness difficult. They lie to protect their fragile ego from criticism and to shift blame, avoiding responsibility for their actions. Narcissists are skilled at manipulation, always on the lookout for their next target. Victims often experience excessive admiration ("love bombing") before becoming entangled, typically with co-dependents who are unaware of the lies being used to trap them.',
+        text: 'Defensive secrecy and dishonesty often serve to protect a fragile ego from accountability or criticism, shifting blame away from their actions. Recognising these cycles clearly — alongside rebuilding your self-worth and boundaries — helps you step out of manipulation and make conscious relationship choices ahead.',
       },
       {
         type: 'notice',
@@ -261,50 +196,229 @@ export const servicePages: Record<string, ServicePage> = {
     ],
   },
 
-  'hypnotherapy': {
+  'life-mastery-coaching': {
     hero: {
-      eyebrow: 'Hypnotherapy',
-      title: 'Deep calm, from which change can grow.',
-      description: 'A focused, trance-like state of deep relaxation used supportively to access inner resources — offered as part of Shanthi\'s integrated therapeutic toolkit.',
-      image: '/images/nature/forest-light.jpg',
-      alt: 'Sunlight filtering through a dense green forest',
+      eyebrow: 'Life Mastery Coaching',
+      title: 'A life by design — not by default.',
+      description: 'Facilitating clients in finding purpose, achieving goals, managing relationships and improving their financial well-being to attain greater fulfilment in life.',
+      image: '/images/nature/forest-path.jpg',
+      alt: 'A peaceful path winding through a lush green forest',
     },
     body: [
       {
         type: 'paragraph',
-        text: `Hypnotherapy is offered by Shanthi as part of her therapeutic toolkit. Through guided relaxation and focused attention, hypnotherapy creates a natural state of deep calm in which the mind becomes more receptive to constructive suggestion, inner resources and new perspectives. It is used supportively alongside her other approaches — never as a replacement for medical care.`,
-      },
-      {
-        type: 'notice',
-        text: 'Hypnotherapy is a complementary, supportive practice and not a substitute for medical or psychiatric treatment. Hypnosis is not sleep — you remain aware and in control throughout a session. It is not suitable for everyone, and suitability is assessed individually. No clinical claims or certifications are implied beyond what has been verified with Shanthi.',
+        text: "Facilitating clients in finding purpose, achieving goals, managing relationships and improving their financial well-being to ensure overall progress and attain greater fulfilment in life. Discover your strengths, overcome self-limiting beliefs and take charge of your life's direction. Create clarity around your goals and move towards a more purposeful and fulfilling future.",
       },
       {
         type: 'heading',
-        text: 'What a Session Is Like',
-      },
-      {
-        type: 'paragraph',
-        text: 'A hypnotherapy session begins with a conversation about what you would like to work on. Shanthi then guides you into a state of deep, comfortable relaxation — a natural, trance-like state you have likely experienced many times before, such as the moment of drifting between wakefulness and sleep. In this state, the mind is relaxed and receptive, and Shanthi works with the suggestions, imagery and resources agreed together. You remain in control at every point, and the session ends gently back to full wakefulness.',
-      },
-      {
-        type: 'heading',
-        text: 'How It Supports Change',
+        text: 'Why Choose Life Mastery Coaching',
       },
       {
         type: 'list',
         items: [
-          'Deep Relaxation: a safe, natural state of calm that helps quiet the noise of everyday stress and opens access to the subconscious mind.',
-          'Supportive Change: reinforcing the goals you bring to therapy — new coping patterns, calmer responses and a stronger sense of self.',
-          'Integrated Care: used thoughtfully alongside coaching, regression therapy and evidence-informed approaches, tailored to what you need.',
+          'Tailored Approach: Each coaching journey is uniquely crafted to suit your individual needs and aspirations.',
+          'Accountability: A supportive framework that encourages accountability, ensuring consistent progress towards your goals.',
+          'Empowerment: You gain the tools and insights needed to take charge of your life and navigate challenges with confidence.',
+          'Sustainable Results: Together, we build habits and practices that lead to lasting positive change and continuous growth.',
+        ],
+      },
+      {
+        type: 'quote',
+        text: 'Dream big. Live even bigger. Shanthi specialises in crafting flexible and independent lifestyles — every moment of the journey intentional, offering the freedom to savour what truly matters.',
+      },
+      {
+        type: 'heading',
+        text: 'The Pillars of Life Mastery',
+      },
+      {
+        type: 'heading',
+        text: 'Discovering Purpose',
+      },
+      {
+        type: 'paragraph',
+        text: 'At the core of this work lies the exploration and understanding of your unique purpose. Together, we delve into the depths of your passions, values, and aspirations, unveiling what truly ignites your soul and aligns every action with your authentic self.',
+      },
+      {
+        type: 'heading',
+        text: 'Achieving Goals',
+      },
+      {
+        type: 'paragraph',
+        text: 'Whether you aspire to advance your career, enhance personal relationships, or begin a new chapter, strategic support and SMART goal-setting help turn meaningful intentions into tangible realities.',
+      },
+      {
+        type: 'heading',
+        text: 'Vision Board Workshops',
+      },
+      {
+        type: 'paragraph',
+        text: 'Interactive visualization sessions where you craft a clear visual representation of your goals, dreams and aspirations — aligning intention with focused daily action.',
+      },
+      {
+        type: 'heading',
+        text: 'Managing Relationships',
+      },
+      {
+        type: 'paragraph',
+        text: 'Navigate interpersonal dynamics, deepen communication skills, establish healthy boundaries and foster lasting bonds across family, marriage, in-laws and personal connections.',
+      },
+      {
+        type: 'heading',
+        text: 'Stress Reduction & Financial Well-being',
+      },
+      {
+        type: 'paragraph',
+        text: 'Build practical stress resilience alongside a healthier relationship with money — creating stability, clarity and freedom to pursue what truly matters in your life.',
+      },
+      {
+        type: 'notice',
+        text: 'Coaching supports personal growth and goal achievement. It is not a substitute for medical or psychiatric care, and no specific outcome is guaranteed.',
+      },
+    ],
+  },
+
+  'inner-child-healing': {
+    hero: {
+      eyebrow: 'Inner Child Healing',
+      title: 'See yourself through the eyes of your inner child.',
+      description: 'Reconnect with your younger self, explore emotional wounds, unmet needs and limiting beliefs, and begin nurturing the parts of you that need attention.',
+      image: '/images/nature/wildflower-meadow.jpg',
+      alt: 'Warm golden light shining across a gentle meadow of blooming wildflowers',
+    },
+    body: [
+      {
+        type: 'paragraph',
+        text: 'We often give the best advice to others but struggle to offer the same understanding to ourselves. Inner Child Healing gives you an opportunity to see yourself differently — through the eyes of your inner child. Through guided inner child work, subconscious techniques and emotional healing practices, reconnect with your younger self, explore emotional wounds, unmet needs and limiting beliefs, and begin nurturing the parts of you that need attention.',
+      },
+      {
+        type: 'quote',
+        text: 'We often give the best advice to others — Inner Child Healing invites you to finally offer that same gentleness and understanding to yourself.',
+      },
+      {
+        type: 'heading',
+        text: 'What Inner Child Healing Explores',
+      },
+      {
+        type: 'list',
+        items: [
+          'Reconnecting With Your Younger Self: gently acknowledging the child within and listening without judgement to what they experienced and needed.',
+          'Emotional Wounds & Unmet Needs: recognising how early experiences continue to shape emotional reactions, self-worth and adult relationships.',
+          'Shifting Limiting Beliefs: identifying silent stories of "not enough" or self-blame formed in childhood and replacing them with compassion.',
+          'Subconscious & Emotional Practices: guided inner child work designed to nurture neglected parts of you and restore a grounded sense of safety.',
         ],
       },
       {
         type: 'heading',
-        text: 'Suitability & Care',
+        text: 'Who This Journey Supports',
       },
       {
         type: 'paragraph',
-        text: 'Hypnotherapy is offered as part of a broader therapeutic plan and is not used in isolation for serious mental-health conditions. Suitability is assessed individually during your discovery call and sessions, and any concerns about medical or psychiatric symptoms are always directed to qualified medical care. Hypnotherapy can be combined with other approaches in Shanthi\'s toolkit — such as REBT, ACT, trauma-informed care and regression therapy — depending on your needs.',
+        text: 'Inner Child Healing is especially meaningful if you find yourself overly critical of yourself, struggling to say no, carrying unexplained emotional heaviness, or repeating relationship dynamics rooted in seeking approval. Each session moves gently at your pace, held in a warm, non-judgemental space.',
+      },
+      {
+        type: 'notice',
+        text: 'Inner Child Healing is a reflective, supportive practice focused on emotional awareness and self-compassion. It is not a substitute for medical or psychiatric treatment, and individual experiences vary.',
+      },
+    ],
+  },
+
+  'life-relationship-patterns': {
+    hero: {
+      eyebrow: 'Breakthrough from Life & Relationship Patterns',
+      title: 'What if your breakdown is the start of your breakthrough?',
+      description: 'Bring hidden subconscious beliefs, emotional triggers and past experiences to the surface — and work towards breaking unhealthy cycles to create a different future.',
+      image: '/images/nature/river-aerial.jpg',
+      alt: 'Aerial view of a clear turquoise river winding through a deep green forest',
+    },
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Everyone reaches a point where life or relationships can feel like a breakdown. But what if that becomes the starting point of your breakthrough? By bringing hidden subconscious beliefs, emotional triggers and past experiences to the surface, we work towards rewiring and reprogramming your subconscious mind to break unhealthy cycles, transform repeating patterns and create a different future for yourself.',
+      },
+      {
+        type: 'quote',
+        text: 'Everyone reaches a point where life or relationships can feel like a breakdown. What if that becomes the starting point of your breakthrough?',
+      },
+      {
+        type: 'heading',
+        text: 'How Repeating Patterns Shift',
+      },
+      {
+        type: 'list',
+        items: [
+          'Bringing Patterns to Light: identifying the recurring choices, emotional triggers and relationship loops that keep returning in new forms.',
+          'Exploring Subconscious Beliefs: tracing how past experiences quietly wired survival responses and expectations about love, trust and self-worth.',
+          'Rewiring & Reprogramming: working through subconscious techniques and reflective practice to respond consciously rather than react from old conditioning.',
+          'Creating a Different Future: building clearer boundaries, emotional steadiness and intentional choices across life and relationships.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'From Awareness to Lasting Change',
+      },
+      {
+        type: 'paragraph',
+        text: 'Insight alone often explains why a pattern happens — yet deep change begins when the subconscious associations behind it are gently reworked. Together, we combine deep emotional exploration with grounded everyday practices so that new patterns hold steady in real life.',
+      },
+      {
+        type: 'notice',
+        text: 'Breakthrough sessions support self-awareness, emotional regulation and behavioural change. They are not a substitute for medical or psychiatric care, and personal progress varies from person to person.',
+      },
+    ],
+  },
+
+  'certification-programmes': {
+    hero: {
+      eyebrow: 'Professional Certification Programmes',
+      title: 'Learn. Transform. Empower Others.',
+      description: 'Do you aspire to become a Life Coach or an Inner Child Healer? Take your first step towards becoming a practitioner who helps others create meaningful transformations.',
+      image: '/images/nature/alpine-lake.jpg',
+      alt: 'Crystal-clear emerald alpine lake reflecting sunlit mountain peaks',
+    },
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Do you aspire to become a Life Coach or an Inner Child Healer? Explore professional certification programmes by Shanthi Akula and take your first step towards becoming a practitioner who helps others create meaningful transformations.',
+      },
+      {
+        type: 'heading',
+        text: 'A. Become a Certified Life Coach',
+      },
+      {
+        type: 'paragraph',
+        text: 'Learn life coaching techniques, practical tools and approaches to help individuals gain clarity, overcome personal challenges, set meaningful goals and create positive changes in their lives.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Foundational and advanced life coaching techniques you can apply immediately in real sessions.',
+          'Practical frameworks for helping clients gain clarity, shift limiting beliefs and set meaningful goals.',
+          'Structured approaches to holding supportive, accountable space for lasting positive change.',
+        ],
+      },
+      {
+        type: 'heading',
+        text: 'B. Become a Certified Inner Child Healer',
+      },
+      {
+        type: 'paragraph',
+        text: 'Learn inner child healing techniques, subconscious approaches and guided practices to help individuals explore childhood experiences, understand emotional wounds and work towards emotional healing and self-discovery.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Guided inner child healing techniques and compassionate facilitation practices.',
+          'Subconscious approaches for exploring childhood experiences, unmet needs and emotional imprints.',
+          'Tools to support individuals thoughtfully through emotional healing and self-discovery.',
+        ],
+      },
+      {
+        type: 'quote',
+        text: 'Learn. Transform. Empower Others.',
+      },
+      {
+        type: 'notice',
+        text: 'Book a free 30-minute discovery call to learn about upcoming cohort dates, programme structure and which certification track best aligns with your path.',
       },
     ],
   },

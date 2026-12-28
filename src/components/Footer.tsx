@@ -100,10 +100,10 @@ export default function Footer() {
             <ul className="mt-5 space-y-3">
               <li>
                 <Link
-                  to="/services/life-mastery-coaching"
+                  to="/services/hypnotherapy"
                   className="font-sans text-sm text-ivory/75 transition-colors duration-300 hover:text-champagne"
                 >
-                  Life Mastery Coaching
+                  Hypnotherapy
                 </Link>
               </li>
               <li>
@@ -124,10 +124,34 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  to="/services/hypnotherapy"
+                  to="/services/life-mastery-coaching"
                   className="font-sans text-sm text-ivory/75 transition-colors duration-300 hover:text-champagne"
                 >
-                  Hypnotherapy
+                  Life Mastery Coaching
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/services/inner-child-healing"
+                  className="font-sans text-sm text-ivory/75 transition-colors duration-300 hover:text-champagne"
+                >
+                  Inner Child Healing
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/services/life-relationship-patterns"
+                  className="font-sans text-sm text-ivory/75 transition-colors duration-300 hover:text-champagne"
+                >
+                  Breakthrough from Life &amp; Relationship Patterns
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/services/certification-programmes"
+                  className="font-sans text-sm text-ivory/75 transition-colors duration-300 hover:text-champagne"
+                >
+                  Become a Life Coach or an Inner Child Healer
                 </Link>
               </li>
             </ul>

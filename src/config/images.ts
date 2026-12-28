@@ -33,6 +33,9 @@ export const images = {
     narcissisticAbuseAlt: nature('ocean-waves'),
     hypnotherapy: nature('forest-light'),
     hypnotherapyAlt: nature('forest-dense'),
+    innerChild: nature('wildflower-meadow'),
+    lifePatterns: nature('river-aerial'),
+    certification: nature('alpine-lake'),
   },
   about: {
     portraitHero: portrait('portrait-1'),

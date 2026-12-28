@@ -20,27 +20,42 @@ const meta: Record<string, SeoMeta> = {
   '/services': {
     title: `Services & Programmes — ${siteConfig.brand.name}`,
     description:
-      'Life mastery coaching, hypnotherapy, past life regression therapy and narcissistic abuse recovery — explore the paths offered by Shanthi Akula.',
+      'Hypnotherapy, past life regression therapy, narcissistic abuse recovery, life mastery coaching, inner child healing, pattern breakthroughs and certification programmes by Shanthi Akula.',
   },
-  '/services/life-mastery-coaching': {
-    title: 'Life Mastery Coaching — Purpose, Goals & Fulfillment',
+  '/services/hypnotherapy': {
+    title: 'Hypnotherapy — Deep Subconscious Healing',
     description:
-      'Guidance in purpose discovery, goal achievement, vision board workshops, relationships, stress reduction and financial well-being for a life by design.',
+      'Guiding individuals into a deeper state of trance to access the subconscious mind, identify root causes and support emotional well-being and positive behavioural changes.',
   },
   '/services/past-life-regression': {
     title: 'Past Life Regression Therapy — Exploratory Self-Understanding',
     description:
-      'A contemplative, exploratory therapeutic approach offering reflection on hidden narratives, generational patterns and the roots of present-day challenges.',
+      'Going back in time to explore recurring patterns, unexplained emotions and deep-rooted experiences for insight and future life progression.',
   },
   '/services/narcissistic-abuse-recovery': {
-    title: 'Breakthrough from Narcissistic Abuse — Recovery & Rebuild',
+    title: 'Breakthrough from Narcissistic Abuse — 6-Step Recovery Framework',
     description:
-      'A compassionate, step-by-step program to recognise, recover from and move beyond narcissistic relationships — healing with strength and clarity.',
+      'A 6-step framework to help you recover, move on, heal and date smart after narcissistic relationships so you can rebuild confidence and attract conscious love.',
   },
-  '/services/hypnotherapy': {
-    title: 'Hypnotherapy — Guided Relaxation for Supportive Change',
+  '/services/life-mastery-coaching': {
+    title: 'Life Mastery Coaching — Purpose, Goals & Fulfillment',
     description:
-      'A focused state of deep relaxation used supportively within an integrated therapeutic toolkit.',
+      'Finding purpose, achieving goals, managing relationships and improving financial well-being for overall progress and lasting fulfilment.',
+  },
+  '/services/inner-child-healing': {
+    title: 'Inner Child Healing — Reconnect & Heal From Within',
+    description:
+      'Guided inner child work, subconscious techniques and emotional healing practices to reconnect with your younger self and nurture unmet needs.',
+  },
+  '/services/life-relationship-patterns': {
+    title: 'Breakthrough from Life & Relationship Patterns',
+    description:
+      'Bring hidden subconscious beliefs, emotional triggers and past experiences to the surface to break unhealthy cycles and transform repeating patterns.',
+  },
+  '/services/certification-programmes': {
+    title: 'Become a Certified Life Coach or Inner Child Healer',
+    description:
+      'Explore professional certification programmes by Shanthi Akula — Certified Life Coach and Certified Inner Child Healer. Learn. Transform. Empower Others.',
   },
   '/approach': {
     title: `My Approach — ${siteConfig.brand.name}`,

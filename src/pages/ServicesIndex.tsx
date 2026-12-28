@@ -6,12 +6,15 @@ import { siteConfig } from '../config/site'
 import { images } from '../config/images'
 import { services } from '../data/services'
 
-const indexImages = [
-  images.services.lifeMastery,
-  images.services.hypnotherapy,
-  images.services.pastLife,
-  images.services.narcissisticAbuse,
-]
+const serviceImageMap: Record<string, string> = {
+  'hypnotherapy': images.services.hypnotherapy,
+  'past-life-regression': images.services.pastLife,
+  'narcissistic-abuse-recovery': images.services.narcissisticAbuse,
+  'life-mastery-coaching': images.services.lifeMastery,
+  'inner-child-healing': images.services.innerChild,
+  'life-relationship-patterns': images.services.lifePatterns,
+  'certification-programmes': images.services.certification,
+}
 
 export default function ServicesIndex() {
   return (
@@ -20,7 +23,7 @@ export default function ServicesIndex() {
         breadcrumb="Services"
         eyebrow="Services & Programmes"
         title="A path for every season of your life."
-        description="From life mastery to deep healing, each service is a carefully considered journey — offered with warmth, integrity and a genuine commitment to your growth."
+        description="From deep subconscious healing and recovery to life mastery and practitioner certification, each programme is a carefully considered journey — offered with warmth, integrity and a genuine commitment to your growth."
         image={images.home.transformation}
         alt="A misty green valley at dawn"
       />
@@ -29,7 +32,7 @@ export default function ServicesIndex() {
         <div className="container-luxe">
           <div className="flex flex-col gap-16">
             {services.map((service, i) => {
-              const image = indexImages[i]
+              const image = serviceImageMap[service.slug] ?? images.home.transformation
               const reversed = i % 2 === 1
               return (
                 <Reveal
@@ -44,7 +47,7 @@ export default function ServicesIndex() {
                       <div className="relative aspect-[4/3] overflow-hidden bg-espresso">
                         <img
                           src={image}
-                          alt={`${service.title} — natural landscape representing this service`}
+                          alt={`${service.title} — natural landscape representing this programme`}
                           className="h-full w-full object-cover transition-transform duration-[1.4s] ease-smooth group-hover:scale-110"
                           loading="lazy"
                         />
@@ -54,7 +57,9 @@ export default function ServicesIndex() {
                   </div>
 
                   <div className={reversed ? 'lg:order-1' : ''}>
-                    <span className="eyebrow">{service.eyebrow}</span>
+                    <span className="eyebrow">
+                      {String(i + 1).padStart(2, '0')} · {service.eyebrow}
+                    </span>
                     <h2 className="heading-lg mt-5 text-3xl text-balance sm:text-4xl">
                       {service.title}
                     </h2>
@@ -66,7 +71,7 @@ export default function ServicesIndex() {
                         to={`/services/${service.slug}`}
                         className="group inline-flex items-center gap-3 rounded-full bg-forest px-7 py-4 font-sans text-sm font-semibold uppercase tracking-wide-2 text-ivory transition-all duration-500 hover:bg-forest-deep hover:shadow-xl"
                       >
-                        Explore this service
+                        Explore this programme
                         <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
                       </Link>
                     </div>
