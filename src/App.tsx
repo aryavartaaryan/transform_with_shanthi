@@ -9,6 +9,7 @@ import ServicesIndex from './pages/ServicesIndex'
 import ServiceDetail from './pages/ServiceDetail'
 import MyApproach from './pages/MyApproach'
 import Testimonials from './pages/Testimonials'
+import QA from './pages/QA'
 import Journal from './pages/Journal'
 import JournalArticle from './pages/JournalArticle'
 import Contact from './pages/Contact'
@@ -32,6 +33,7 @@ export default function App() {
           <Route path="/services/:slug" element={<ServiceDetail />} />
           <Route path="/approach" element={<MyApproach />} />
           <Route path="/testimonials" element={<Testimonials />} />
+          <Route path="/qa" element={<QA />} />
           <Route path="/journal" element={<Journal />} />
           <Route path="/journal/:slug" element={<JournalArticle />} />
           <Route path="/contact" element={<Contact />} />

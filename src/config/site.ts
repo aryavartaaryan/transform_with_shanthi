@@ -61,7 +61,8 @@ export const siteConfig = {
     { label: 'About', path: '/about' },
     { label: 'Services', path: '/services' },
     { label: 'My Approach', path: '/approach' },
-    { label: 'Journal', path: '/journal' },
+    { label: 'Testimonials', path: '/testimonials' },
+    { label: 'Q & A', path: '/qa' },
     { label: 'Contact', path: '/contact' },
   ],
 

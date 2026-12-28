@@ -67,6 +67,11 @@ const meta: Record<string, SeoMeta> = {
     description:
       'Authentic reflections from clients of Shanthi Akula — healing, empowerment and the journey back to self.',
   },
+  '/qa': {
+    title: `Q & A — ${siteConfig.brand.name}`,
+    description:
+      'Answers to common questions about clarity calls, hypnotherapy, past life regression, inner child healing, narcissistic abuse recovery and certification programmes.',
+  },
   '/journal': {
     title: `Journal & Insights — ${siteConfig.brand.name}`,
     description:

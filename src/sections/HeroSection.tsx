@@ -23,7 +23,6 @@ export default function HeroSection() {
         animate={reduceMotion ? undefined : { scale: 1 }}
         transition={{ duration: 2.4, ease }}
         loading="eager"
-        fetchPriority="high"
       />
 
       {/* Deep emerald-forest green gradient veil matching ananta theme */}
@@ -114,7 +113,6 @@ export default function HeroSection() {
                 alt="Shanthi Akula, therapist and life mastery coach"
                 className="aspect-[3/4] w-full rounded-[117px_117px_25px_25px] object-cover object-[center_20%] sm:rounded-[127px_127px_29px_29px] md:rounded-[132px_132px_29px_29px] lg:rounded-[189px_189px_37px_37px]"
                 loading="eager"
-                fetchPriority="high"
               />
             </div>
             <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 rounded-full border border-[#B56852]/45 bg-[#F4EFE6] px-5 py-2 shadow-[0_2px_0_0_rgba(181,104,82,0.5),0_14px_30px_-10px_rgba(6,22,18,0.45)] sm:px-6 sm:py-2.5 md:px-5 md:py-2 lg:-bottom-5 lg:w-[86%] lg:max-w-[330px] lg:px-7 lg:py-3">

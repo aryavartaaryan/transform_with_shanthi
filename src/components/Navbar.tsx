@@ -72,20 +72,20 @@ export default function Navbar() {
             <Link
               to="/"
               aria-label={`${siteConfig.brand.name} — home`}
-              className="whitespace-nowrap shrink-0 rounded-full py-1 font-display text-[1.45rem] font-semibold italic leading-none tracking-[-0.015em] text-forest-deep transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold md:text-[1.45rem] lg:text-[1.75rem]"
+              className="whitespace-nowrap shrink-0 rounded-full py-1 font-display text-[1.45rem] font-semibold italic leading-none tracking-[-0.015em] text-forest-deep transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold md:text-[1.28rem] lg:text-[1.58rem] xl:text-[1.75rem]"
             >
               {siteConfig.brand.name}
             </Link>
 
             {/* Zone 2 & 3: Navigation links + divider + Contact CTA (tablet & laptop) */}
-            <div className="hidden items-center md:flex md:gap-5 lg:gap-7">
-              <ul className="flex items-center md:gap-4 lg:gap-9">
+            <div className="hidden items-center md:flex md:gap-2.5 lg:gap-5 xl:gap-7">
+              <ul className="flex items-center md:gap-3 lg:gap-6 xl:gap-9">
                 {navLinks.map((item) => (
                   <li key={item.path} className="shrink-0">
                     <NavLink
                       to={item.path}
                       className={({ isActive }) =>
-                        `relative inline-flex items-center py-2 font-sans text-[11px] font-normal uppercase leading-none tracking-[0.16em] whitespace-nowrap shrink-0 transition-colors duration-300 ease-out after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:rounded-full after:bg-[#B56852]/55 after:origin-center after:transition-transform after:duration-300 after:ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold lg:text-[0.8125rem] lg:tracking-[0.18em] ${
+                        `relative inline-flex items-center py-2 font-sans text-[10px] font-normal uppercase leading-none tracking-[0.11em] whitespace-nowrap shrink-0 transition-colors duration-300 ease-out after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:rounded-full after:bg-[#B56852]/55 after:origin-center after:transition-transform after:duration-300 after:ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold lg:text-[0.75rem] lg:tracking-[0.15em] xl:text-[0.8125rem] xl:tracking-[0.18em] ${
                           isActive
                             ? 'text-forest-deep after:scale-x-100'
                             : 'text-espresso/60 hover:text-forest-deep after:scale-x-0 hover:after:scale-x-100'
@@ -108,7 +108,7 @@ export default function Navbar() {
               <Link
                 to="/contact"
                 aria-current={isContactActive ? 'page' : undefined}
-                className={`inline-flex h-[42px] shrink-0 items-center justify-center rounded-full px-5 font-sans text-[11px] font-bold uppercase leading-none tracking-[0.16em] text-ivory whitespace-nowrap shadow-[0_2px_12px_-2px_rgba(26,26,26,0.25)] transition-all duration-300 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold lg:h-[46px] lg:px-6 lg:text-[0.8125rem] lg:tracking-[0.18em] ${
+                className={`inline-flex h-[38px] shrink-0 items-center justify-center rounded-full px-3.5 font-sans text-[10px] font-bold uppercase leading-none tracking-[0.13em] text-ivory whitespace-nowrap shadow-[0_2px_12px_-2px_rgba(26,26,26,0.25)] transition-all duration-300 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold lg:h-[44px] lg:px-5 lg:text-[0.75rem] lg:tracking-[0.16em] xl:h-[46px] xl:px-6 xl:text-[0.8125rem] xl:tracking-[0.18em] ${
                   isContactActive
                     ? 'bg-[#B56852] hover:bg-[#B56852]/90'
                     : 'bg-forest-deep hover:bg-[#B56852] active:scale-[0.98]'
