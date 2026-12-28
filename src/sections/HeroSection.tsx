@@ -94,25 +94,27 @@ export default function HeroSection() {
             </motion.div>
           </div>
 
-          {/* Shanthi portrait — curved top arch frame matching ananta */}
+          {/* Shanthi portrait — larger 3:4 arch frame matching original alignment */}
           <motion.div
             initial={reduceMotion ? false : { opacity: 0, y: 40 }}
             animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
             transition={{ duration: 1.3, ease, delay: 0.6 }}
-            className="relative mx-auto hidden w-full max-w-[360px] lg:block"
+            className="relative mx-auto hidden w-full max-w-sm lg:block"
           >
-            <div className="relative overflow-hidden rounded-[180px_180px_2.5rem_2.5rem] border-[3px] border-[#f1ede3]/35 shadow-[0_20px_50px_rgba(10,24,20,0.38)]">
+            <div className="relative overflow-hidden rounded-[192px_192px_2.5rem_2.5rem] border-[3px] border-[#f1ede3]/35 shadow-[0_20px_50px_rgba(10,24,20,0.38)]">
               <img
                 src={images.about.portraitHero}
                 alt="Shanthi Akula, therapist and life mastery coach"
-                className="aspect-[4/5] w-full rounded-[177px_177px_37px_37px] object-cover object-[center_20%]"
+                className="aspect-[3/4] w-full rounded-[189px_189px_37px_37px] object-cover object-[center_20%]"
                 loading="eager"
                 fetchPriority="high"
               />
             </div>
-            <div className="absolute bottom-5 -left-6 rounded-2xl border border-[#f1ede3]/30 bg-[#123d35]/[0.70] px-6 py-4 shadow-[0_18px_44px_-12px_rgba(6,22,18,0.45)] backdrop-blur-xl">
-              <p className="font-display text-2xl leading-none text-[#fffdf9]">Shanthi Akula</p>
-              <p className="mt-2 font-sans text-[0.65rem] uppercase tracking-wide-3 text-[#e2b882]">
+            <div className="absolute bottom-4 -left-4 rounded-2xl border border-[#f1ede3]/30 bg-[#123d35]/[0.70] px-4 py-2.5 shadow-[0_14px_34px_-10px_rgba(6,22,18,0.45)] backdrop-blur-xl">
+              <p className="font-display text-[1.15rem] leading-tight text-[#fffdf9]">
+                Shanthi Akula
+              </p>
+              <p className="mt-0.5 font-sans text-[0.58rem] uppercase tracking-[0.18em] text-[#e2b882] whitespace-nowrap">
                 Healing · Empowerment · Growth
               </p>
             </div>
