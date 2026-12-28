@@ -12,8 +12,8 @@ const portrait = (name: string) => `/images/shanthi/${name}.jpg`
 
 export const images = {
   hero: {
-    /** Cinematic mountain lake at dawn — homepage hero backdrop */
-    landscape: nature('hero-mountains'),
+    /** Himalayan sunrise peaks above clouds — homepage hero backdrop (from ananta repo) */
+    landscape: nature('hero-himalaya'),
   },
   home: {
     aboutSplit: nature('forest-light'),
