@@ -1,4 +1,5 @@
 import HeroSection from '../sections/HeroSection'
+import ImpactStatsSection from '../sections/ImpactStatsSection'
 import BrandIntroSection from '../sections/BrandIntroSection'
 import TransformationSection from '../sections/TransformationSection'
 import SelfDiscoverySection from '../sections/SelfDiscoverySection'
@@ -13,6 +14,7 @@ export default function Home() {
   return (
     <>
       <HeroSection />
+      <ImpactStatsSection />
       <BrandIntroSection />
       <TransformationSection />
       <SelfDiscoverySection />

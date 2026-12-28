@@ -103,18 +103,20 @@ export default function HeroSection() {
             transition={{ duration: 1.3, ease, delay: 0.6 }}
             className="relative mx-auto hidden w-full max-w-[360px] lg:block"
           >
-            <div className="relative overflow-hidden rounded-t-full rounded-b-[2.5rem] border-[3px] border-[#f1ede3]/35 shadow-[0_20px_50px_rgba(10,24,20,0.38)]">
+            <div className="relative overflow-hidden rounded-[180px_180px_2.5rem_2.5rem] border-[3px] border-[#f1ede3]/35 shadow-[0_20px_50px_rgba(10,24,20,0.38)]">
               <img
                 src={images.about.portraitHero}
                 alt="Shanthi Akula, therapist and life mastery coach"
-                className="aspect-[4/5] w-full object-cover object-[center_20%]"
+                className="aspect-[4/5] w-full rounded-[177px_177px_37px_37px] object-cover object-[center_20%]"
                 loading="eager"
                 fetchPriority="high"
               />
             </div>
-            <div className="absolute -bottom-7 left-8 rounded-full bg-forest-deep/80 px-6 py-3 backdrop-blur-md">
-              <p className="font-display text-lg text-ivory">Shanthi Akula</p>
-              <p className="font-sans text-[0.65rem] uppercase tracking-wide-3 text-champagne">
+            <div className="absolute -bottom-7 left-8 rounded-full border border-[#dda96d]/50 bg-[#F8F6F0]/[0.96] px-6 py-3 shadow-[0_14px_34px_-10px_rgba(10,24,20,0.45)] backdrop-blur-md">
+              <p className="font-display text-lg font-medium leading-tight text-forest-deep">
+                Shanthi Akula
+              </p>
+              <p className="mt-0.5 font-sans text-[0.65rem] font-semibold uppercase tracking-wide-3 text-[#B56852]">
                 Healing · Empowerment · Growth
               </p>
             </div>
