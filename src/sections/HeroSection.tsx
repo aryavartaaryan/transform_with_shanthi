@@ -110,7 +110,7 @@ export default function HeroSection() {
                 fetchPriority="high"
               />
             </div>
-            <div className="absolute -bottom-8 left-6 rounded-2xl border border-[#f1ede3]/30 bg-[#123d35]/[0.52] px-7 py-5 shadow-[0_18px_44px_-12px_rgba(6,22,18,0.45)] backdrop-blur-xl">
+            <div className="absolute bottom-5 -left-6 rounded-2xl border border-[#f1ede3]/30 bg-[#123d35]/[0.70] px-6 py-4 shadow-[0_18px_44px_-12px_rgba(6,22,18,0.45)] backdrop-blur-xl">
               <p className="font-display text-2xl leading-none text-[#fffdf9]">Shanthi Akula</p>
               <p className="mt-2 font-sans text-[0.65rem] uppercase tracking-wide-3 text-[#e2b882]">
                 Healing · Empowerment · Growth
