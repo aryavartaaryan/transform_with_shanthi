@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal'
 import { ArrowRight, Check } from '../components/icons'
-import { siteConfig } from '../config/site'
 import { images } from '../config/images'
 
 const whatToExpect = [
@@ -45,15 +45,13 @@ export default function DiscoveryCallSection() {
 
           <Reveal light delay={0.15} className="mt-12">
             <div className="mx-auto flex max-w-2xl flex-col gap-3 sm:flex-row sm:justify-center">
-              <a
-                href={siteConfig.booking.discoveryCallUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/book-call"
                 className="group inline-flex items-center justify-center gap-3 rounded-full bg-champagne px-9 py-5 font-sans text-sm font-semibold uppercase tracking-wide-2 text-forest transition-all duration-500 hover:bg-ivory hover:shadow-2xl hover:shadow-espresso/40"
               >
                 Book Your Free Discovery Call
                 <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
-              </a>
+              </Link>
             </div>
             <p className="mt-4 font-sans text-xs uppercase tracking-wide-3 text-ivory/60">
               30 minutes · Free · No obligation

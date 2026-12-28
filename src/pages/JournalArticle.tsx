@@ -4,7 +4,6 @@ import CTAButton from '../components/CTAButton'
 import { ArrowLeft, ArrowRight } from '../components/icons'
 import { articles, getArticle } from '../data/journal'
 import NotFound from './NotFound'
-import { siteConfig } from '../config/site'
 
 export default function JournalArticle() {
   const { slug } = useParams()
@@ -79,7 +78,7 @@ export default function JournalArticle() {
               is a gentle place to begin.
             </p>
             <div className="mt-7">
-              <CTAButton href={siteConfig.booking.discoveryCallUrl} external variant="primary" label="Book a Discovery Call" />
+              <CTAButton to="/book-call" variant="primary" label="Book a Discovery Call" />
             </div>
           </div>
         </Reveal>

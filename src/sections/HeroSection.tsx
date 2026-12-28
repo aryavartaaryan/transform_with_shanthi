@@ -78,15 +78,13 @@ export default function HeroSection() {
               transition={{ duration: 1, ease, delay: 0.45 }}
               className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center"
             >
-              <a
-                href={siteConfig.booking.discoveryCallUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/book-call"
                 className="group inline-flex items-center justify-center gap-3 rounded-full bg-champagne px-9 py-5 font-sans text-sm font-semibold uppercase tracking-wide-2 text-[#0d2b25] transition-all duration-500 hover:bg-[#f1ede3] hover:shadow-[0_18px_40px_-14px_rgba(10,24,20,0.45)]"
               >
                 Book a Discovery Call
                 <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
-              </a>
+              </Link>
               <Link
                 to="/approach"
                 className="inline-flex items-center justify-center gap-3 rounded-full border border-[#f1ede3]/35 bg-[#0d2b25]/25 px-9 py-5 font-sans text-sm font-semibold uppercase tracking-wide-2 text-[#f1ede3] backdrop-blur-sm transition-all duration-500 hover:border-[#f1ede3] hover:bg-[#f1ede3]/10"
@@ -112,11 +110,9 @@ export default function HeroSection() {
                 fetchPriority="high"
               />
             </div>
-            <div className="absolute -bottom-7 left-8 rounded-full border border-[#dda96d]/50 bg-[#F8F6F0]/[0.96] px-6 py-3 shadow-[0_14px_34px_-10px_rgba(10,24,20,0.45)] backdrop-blur-md">
-              <p className="font-display text-lg font-medium leading-tight text-forest-deep">
-                Shanthi Akula
-              </p>
-              <p className="mt-0.5 font-sans text-[0.65rem] font-semibold uppercase tracking-wide-3 text-[#B56852]">
+            <div className="absolute -bottom-8 left-6 rounded-2xl border border-[#f1ede3]/30 bg-[#123d35]/[0.52] px-7 py-5 shadow-[0_18px_44px_-12px_rgba(6,22,18,0.45)] backdrop-blur-xl">
+              <p className="font-display text-2xl leading-none text-[#fffdf9]">Shanthi Akula</p>
+              <p className="mt-2 font-sans text-[0.65rem] uppercase tracking-wide-3 text-[#e2b882]">
                 Healing · Empowerment · Growth
               </p>
             </div>

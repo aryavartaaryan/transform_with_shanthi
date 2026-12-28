@@ -165,16 +165,14 @@ export default function Footer() {
             <p className="mt-5 font-sans text-sm text-ivory/75">
               Book a free 30-minute clarity call and take the first step back to yourself.
             </p>
-            <a
-              href={siteConfig.booking.discoveryCallUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/book-call"
               className="group mt-6 inline-flex items-center gap-3 rounded-full bg-champagne px-7 py-3.5 font-sans text-sm font-semibold uppercase tracking-wide-2 text-forest transition-all duration-500 hover:bg-ivory"
             >
               <Leaf className="h-4 w-4" />
               Book a Discovery Call
               <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
-            </a>
+            </Link>
           </div>
         </div>
 

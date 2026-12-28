@@ -207,7 +207,7 @@ export default function About() {
               {siteConfig.brand.tagline} — begin with a free 30-minute clarity call.
             </p>
             <div className="mt-10">
-              <CTAButton href={siteConfig.booking.discoveryCallUrl} external variant="light" label="Book a Discovery Call" />
+              <CTAButton to="/book-call" variant="light" label="Book a Discovery Call" />
             </div>
           </Reveal>
         </div>

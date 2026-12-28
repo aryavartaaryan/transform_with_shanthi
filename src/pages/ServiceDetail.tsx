@@ -5,7 +5,6 @@ import SectionHeading from '../components/SectionHeading'
 import { ArrowRight, Check, Quote, Leaf } from '../components/icons'
 import { services, getService } from '../data/services'
 import { servicePages, type ContentBlock } from '../data/serviceContent'
-import { siteConfig } from '../config/site'
 import NotFound from './NotFound'
 
 function Block({ block }: { block: ContentBlock }) {
@@ -134,15 +133,13 @@ export default function ServiceDetail() {
                 with no obligation and no pressure.
               </p>
               <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <a
-                  href={siteConfig.booking.discoveryCallUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/book-call"
                   className="group inline-flex items-center justify-center gap-3 rounded-full bg-champagne px-9 py-5 font-sans text-sm font-semibold uppercase tracking-wide-2 text-forest transition-all duration-500 hover:bg-ivory"
                 >
                   Book a Discovery Call
                   <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
-                </a>
+                </Link>
                 <Link to="/contact" className="btn-outline !border-champagne/60 !text-ivory hover:!bg-ivory/10">
                   Ask a Question
                 </Link>

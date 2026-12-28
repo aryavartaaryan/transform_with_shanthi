@@ -189,15 +189,14 @@ export default function Navbar() {
 
           {/* Bottom primary action */}
           <div className="pt-4">
-            <a
-              href={siteConfig.booking.discoveryCallUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/book-call"
+              onClick={() => setOpen(false)}
               className="btn-light w-full"
             >
               {siteConfig.booking.discoveryCallLabel}
               <ArrowRight className="h-4 w-4" />
-            </a>
+            </Link>
             <p className="mt-4 text-center font-sans text-xs tracking-wide-2 text-champagne/80">
               A free 30-minute clarity call
             </p>

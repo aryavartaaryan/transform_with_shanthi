@@ -19,10 +19,10 @@ export default function BrandIntroSection() {
                 loading="lazy"
               />
             </div>
-            <div className="absolute -bottom-8 -right-4 hidden rounded-2xl bg-forest px-7 py-5 sm:block">
-              <p className="font-display text-2xl text-ivory leading-none">Six years</p>
-              <p className="mt-2 font-sans text-[0.65rem] uppercase tracking-wide-3 text-champagne">
-                From IT Professional to Healer
+            <div className="absolute -bottom-8 -right-4 hidden max-w-[260px] rounded-2xl bg-forest px-7 py-5 sm:block">
+              <p className="font-display text-2xl leading-none text-ivory">Seven years</p>
+              <p className="mt-2 font-sans text-[0.65rem] uppercase leading-relaxed tracking-wide-3 text-champagne">
+                From Regression Test Engineer to Regression Therapist
               </p>
             </div>
           </div>
@@ -34,6 +34,9 @@ export default function BrandIntroSection() {
           <h2 className="heading-lg mt-5 text-4xl text-balance sm:text-5xl">
             A joyful being, a seeker of truth — here to walk with you through your darkest seasons and into your brightest growth.
           </h2>
+          <p className="mt-5 font-display text-2xl italic leading-snug text-[#B56852] sm:text-[1.75rem]">
+            From Regression Test Engineer to Regression Therapist.
+          </p>
           <div className="divider-leaf mt-7" />
           <p className="mt-7 max-w-xl text-pretty font-sans text-base leading-relaxed text-espresso/75 sm:text-lg">
             {siteConfig.brand.description} Shanthi is a therapist, hypnotherapist, past life regression
@@ -42,8 +45,9 @@ export default function BrandIntroSection() {
             a deeper relationship with yourself.
           </p>
           <p className="mt-5 max-w-xl text-pretty font-sans text-base leading-relaxed text-espresso/75 sm:text-lg">
-            Her approach is warm, honest and deeply personal — shaped by her own journey from a career
-            in IT to the work she was always meant to do.
+            Her approach is warm, honest and deeply personal — shaped by her own journey from
+            working as a Regression Test Engineer for seven years to the work she was always meant
+            to do.
           </p>
           <div className="mt-10">
             <CTAButton to="/about" variant="outline" label="About Shanthi" />

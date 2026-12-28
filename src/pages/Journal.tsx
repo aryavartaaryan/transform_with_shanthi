@@ -4,7 +4,6 @@ import Reveal from '../components/Reveal'
 import { ArrowRight, Leaf } from '../components/icons'
 import { articles, articleCategories } from '../data/journal'
 import { images } from '../config/images'
-import { siteConfig } from '../config/site'
 
 export default function Journal() {
   return (
@@ -79,15 +78,13 @@ export default function Journal() {
                 <p className="font-sans text-sm text-espresso/65">
                   Want to walk this journey with Shanthi directly?
                 </p>
-                <a
-                  href={siteConfig.booking.discoveryCallUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/book-call"
                   className="group mt-6 inline-flex items-center gap-3 rounded-full bg-forest px-8 py-4 font-sans text-sm font-semibold uppercase tracking-wide-2 text-ivory transition-all duration-500 hover:bg-forest-deep"
                 >
                   Book a Discovery Call
                   <ArrowRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" />
-                </a>
+                </Link>
               </div>
             </Reveal>
           ) : (

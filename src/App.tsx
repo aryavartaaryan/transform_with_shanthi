@@ -12,6 +12,7 @@ import Testimonials from './pages/Testimonials'
 import Journal from './pages/Journal'
 import JournalArticle from './pages/JournalArticle'
 import Contact from './pages/Contact'
+import BookCall from './pages/BookCall'
 import PrivacyPolicy from './pages/PrivacyPolicy'
 import TermsOfUse from './pages/TermsOfUse'
 import RefundPolicy from './pages/RefundPolicy'
@@ -34,6 +35,7 @@ export default function App() {
           <Route path="/journal" element={<Journal />} />
           <Route path="/journal/:slug" element={<JournalArticle />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/book-call" element={<BookCall />} />
           <Route path="/privacy" element={<PrivacyPolicy />} />
           <Route path="/terms" element={<TermsOfUse />} />
           <Route path="/refund" element={<RefundPolicy />} />

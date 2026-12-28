@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import { ArrowRight } from '../components/icons'
-import { siteConfig } from '../config/site'
 import { images } from '../config/images'
 import { services } from '../data/services'
 
@@ -92,15 +91,13 @@ export default function ServicesIndex() {
                 with no obligation to continue.
               </p>
               <div className="mt-7">
-                <a
-                  href={siteConfig.booking.discoveryCallUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/book-call"
                   className="btn-primary"
                 >
                   Book a Discovery Call
                   <ArrowRight className="h-4 w-4" />
-                </a>
+                </Link>
               </div>
             </div>
           </Reveal>

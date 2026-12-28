@@ -4,7 +4,6 @@ import SectionHeading from '../components/SectionHeading'
 import CTAButton from '../components/CTAButton'
 import { images } from '../config/images'
 import { approaches } from '../data/approaches'
-import { siteConfig } from '../config/site'
 
 const principles = [
   {
@@ -109,7 +108,7 @@ export default function MyApproach() {
               The right approach is the one that meets you — honestly, respectfully, and at your pace.
             </p>
             <div className="mt-10">
-              <CTAButton href={siteConfig.booking.discoveryCallUrl} external variant="light" label="Book a Discovery Call" />
+              <CTAButton to="/book-call" variant="light" label="Book a Discovery Call" />
             </div>
           </Reveal>
         </div>

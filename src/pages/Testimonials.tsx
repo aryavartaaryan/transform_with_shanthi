@@ -4,7 +4,6 @@ import CTAButton from '../components/CTAButton'
 import { Quote } from '../components/icons'
 import { testimonials } from '../data/testimonials'
 import { images } from '../config/images'
-import { siteConfig } from '../config/site'
 
 const portraits = [images.home.aboutSplit, images.home.journal, images.about.timeline]
 
@@ -72,7 +71,7 @@ export default function Testimonials() {
               Your story could be the next chapter of healing.
             </p>
             <div className="mt-8">
-              <CTAButton href={siteConfig.booking.discoveryCallUrl} external variant="primary" label="Book a Discovery Call" />
+              <CTAButton to="/book-call" variant="primary" label="Book a Discovery Call" />
             </div>
           </Reveal>
         </div>

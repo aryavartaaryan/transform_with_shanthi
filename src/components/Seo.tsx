@@ -77,6 +77,11 @@ const meta: Record<string, SeoMeta> = {
     description:
       'Reach Shanthi Akula with an enquiry, or book your free 30-minute clarity call. A door is always open.',
   },
+  '/book-call': {
+    title: `Contact Us & Book a Discovery Call — ${siteConfig.brand.name}`,
+    description:
+      'Share your details and pick a convenient date and time slot for your free 30-minute clarity call with Shanthi Akula.',
+  },
   '/privacy': {
     title: `Privacy Policy — ${siteConfig.brand.name}`,
     description:
