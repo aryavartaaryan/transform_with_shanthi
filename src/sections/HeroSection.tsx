@@ -111,15 +111,12 @@ export default function HeroSection() {
                 fetchPriority="high"
               />
             </div>
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 rounded-2xl border border-white/90 bg-gradient-to-br from-white/[0.68] via-white/[0.52] to-white/[0.42] px-3.5 py-2 shadow-[0_12px_32px_-10px_rgba(6,22,18,0.30),inset_0_1px_1px_rgba(255,255,255,0.95)] backdrop-blur-2xl backdrop-saturate-150 md:-left-4 md:bottom-4 md:translate-x-0 lg:px-4 lg:py-2.5">
-              <p className="flex items-center justify-center gap-1.5 whitespace-nowrap font-sans text-[0.54rem] font-semibold uppercase tracking-[0.16em] text-[#1f4d43] md:justify-start lg:text-[0.58rem]">
-                <span aria-hidden="true" className="text-[0.6rem] text-[#b47b34]">
-                  ✦
-                </span>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 rounded-full border border-[#B56852]/45 bg-[#F4EFE6] px-5 py-2 shadow-[0_2px_0_0_rgba(181,104,82,0.5),0_14px_30px_-10px_rgba(6,22,18,0.45)] sm:px-6 sm:py-2.5 md:px-5 md:py-2 lg:-bottom-5 lg:w-[86%] lg:max-w-[330px] lg:px-7 lg:py-3">
+              <p className="whitespace-nowrap text-center font-display text-[0.98rem] leading-tight text-[#0f2a23] sm:text-[1.05rem] md:text-[1rem] lg:text-left lg:text-[1.2rem]">
                 Shanthi Akula
               </p>
-              <p className="mt-0.5 whitespace-nowrap text-center font-sans text-[0.76rem] font-medium leading-tight text-[#0c2620] md:text-left lg:text-[0.84rem]">
-                Therapist · Coach · Healer
+              <p className="mt-0.5 whitespace-nowrap text-center font-sans text-[0.48rem] font-medium uppercase tracking-[0.16em] text-[#9f503b] sm:text-[0.52rem] md:text-[0.48rem] lg:text-left lg:text-[0.56rem] lg:tracking-[0.2em]">
+                Healing · Empowerment · Growth
               </p>
             </div>
           </motion.div>
