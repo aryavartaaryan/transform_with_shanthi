@@ -55,16 +55,13 @@ export default function HeroSection() {
               initial={reduceMotion ? false : { opacity: 0, y: 28 }}
               animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
               transition={{ duration: 1.1, ease, delay: 0.15 }}
-              className="mt-4 font-display leading-[1.03] sm:mt-6"
+              className="mt-4 font-display leading-[1.04] tracking-tight sm:mt-6"
             >
-              <span className="block whitespace-nowrap text-[2.05rem] font-light tracking-[0.03em] text-[#f1ede3] sm:text-[2.75rem] md:text-[2.25rem] lg:text-[3.15rem] xl:text-[3.95rem]">
-                Rewire Your Mind.
+              <span className="block text-[2.45rem] font-light tracking-[0.02em] text-[#f1ede3] sm:text-5xl md:text-[2.95rem] lg:text-[4rem] xl:text-[4.5rem]">
+                Find Your Way Back
               </span>
-              <span className="block whitespace-nowrap text-[2.2rem] font-medium tracking-[0.01em] text-[#E29A82] sm:text-[2.95rem] md:text-[2.45rem] lg:text-[3.45rem] xl:text-[4.3rem]">
-                Break the Patterns.
-              </span>
-              <span className="block whitespace-nowrap text-[2.1rem] font-semibold tracking-[-0.02em] text-[#dda96d] sm:text-[2.85rem] md:text-[2.32rem] lg:text-[3.25rem] xl:text-[4.05rem]">
-                Transform Your Life.
+              <span className="block text-[2.6rem] font-medium tracking-[-0.02em] text-[#dda96d] sm:text-[3.2rem] md:text-[3.1rem] lg:text-[4.2rem] xl:text-[4.75rem]">
+                to Yourself.
               </span>
             </motion.h1>
 
