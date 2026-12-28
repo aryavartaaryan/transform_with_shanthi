@@ -56,11 +56,13 @@ export default function HeroSection() {
               initial={reduceMotion ? false : { opacity: 0, y: 28 }}
               animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
               transition={{ duration: 1.1, ease, delay: 0.15 }}
-              className="mt-4 font-display text-[2.65rem] font-medium leading-[1.04] tracking-tight text-[#f1ede3] text-balance sm:mt-6 sm:text-5xl md:text-[3.1rem] lg:text-7xl"
+              className="mt-4 font-display text-[2.2rem] font-medium leading-[1.06] tracking-tight text-[#f1ede3] sm:mt-6 sm:text-[2.9rem] md:text-[2.65rem] lg:text-[3.65rem] xl:text-[4.25rem]"
             >
-              Find Your Way Back
+              Rewire Your Mind.
               <br />
-              <span className="text-[#dda96d]">to Yourself.</span>
+              Break the Patterns.
+              <br />
+              <span className="text-[#dda96d]">Transform Your Life.</span>
             </motion.h1>
 
             <motion.p
